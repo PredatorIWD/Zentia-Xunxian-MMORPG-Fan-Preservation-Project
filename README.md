@@ -1,4 +1,10 @@
+<div align="center">
+
+**English** | [简体中文 (AI 翻译)](README_zh.md)
+
 # Zentia / Xunxian /《寻仙》MMORPG - Fan Preservation Project
+
+</div>
 
 > [!IMPORTANT]
 > **File help request!**  
@@ -16,7 +22,7 @@
   - [Archiving](#archiving)
     - [Archiving Xunxian (2008-Today)](#archiving-xunxian-2008-today)
     - [Archiving Zentia (2010-2012)](#archiving-zentia-2010-2012)
-    - [Archiving Xunxian published in Malaysia by Cubinet Interactive (Cubizone) (2010-2014?)](#archiving-xunxian-published-in-malaysia-by-cubinet-interactive-cubizone-2010-2014)
+    - [Archiving Xunxian published in Malaysia by Cubinet Interactive (Cubizone) (2009-2014?)](#archiving-xunxian-published-in-malaysia-by-cubinet-interactive-cubizone-2009-2014)
     - [Archived versions of other games from the same developer](#archived-versions-of-other-games-from-the-same-developer)
   - [Reverse engineering](#reverse-engineering)
     - [Some of the more important completed tasks](#some-of-the-more-important-completed-tasks)
@@ -78,20 +84,24 @@ Different regional versions of the game didn't all get updated at the exact same
 ### Archiving Xunxian (2008-Today):
 
 **Full clients** (~0.8XXX.XX? to 8.X.X.X+ exist):  
-**Have:** 3.0.4.1 3.0.20.1 3.0.21.1 3.1.0.1 3.1.3.1 3.1.7.1 3.1.22.1 3.2.4.1 3.2.20.1 3.2.22.1 3.3.0.1 3.3.4.1 3.3.21.1 3.4.0.1 3.4.3.1 3.4.23.1 3.5.6.1 3.5.42.1 3.5.63.1 3.6.4.1 3.6.5.1 3.6.42.1 3.7.0.1 3.7.2.1 3.7.40.1 3.8.0.1 3.8.5.1 3.8.10.1 3.8.14.1 3.8.41.1 3.9.0.1 3.9.3.1 3.9.20.1 3.9.22.1 4.1.2.1 4.2.0.1 4.2.2.1 4.3.2.1 7.0.26.1 8.0.3.1 8.1.1.1 8.2.0.1 8.2.3.1  
-**Important missing:** All before 3.X.X.X to ~0.8XXX.XX? and before?. It's especially important to find any 0.X version of the game.  
-...? 0.8011.07, 0.8105.06, XunXian_V0.8204.05.exe, XunXian_V0.8204.07.exe, XunXian_V0.8304.05.exe, 1.1.4.1, XunXian_V1.2.2.1.exe, XunXian_V1.3.45.1.exe, XunXian_V1.4.4.1.exe, XunXian_V1.4.23.1.exe, XunXian_V2.1.4.1.exe  
+**Have:**  
+3.0.4.1 3.0.20.1 3.0.21.1 3.1.0.1 3.1.3.1 3.1.7.1 3.1.22.1 3.2.4.1 3.2.20.1 3.2.22.1 3.3.0.1 3.3.4.1 3.3.21.1 3.4.0.1 3.4.3.1 3.4.23.1 3.5.6.1 3.5.42.1 3.5.63.1 3.6.4.1 3.6.5.1 3.6.42.1 3.7.0.1 3.7.2.1 3.7.40.1 3.8.0.1 3.8.5.1 3.8.10.1 3.8.14.1 3.8.41.1 3.9.0.1 3.9.3.1 3.9.20.1 3.9.22.1 4.1.2.1 4.2.0.1 4.2.2.1 4.3.2.1 7.0.26.1 8.0.3.1 8.1.1.1 8.2.0.1 8.2.3.1  
+**Important missing:**  
+All before 3.X.X.X to ~0.8XXX.XX? and before?. It's especially important to find any 0.X version of the game.  
+...? 0.8011.07, 0.8105.06, XunXian_V0.8204.05.exe, XunXian_V0.8204.07.exe, XunXian_V0.8304.05.exe, 1.1.4.1, XunXian_V1.2.2.1.exe, XunXian_V1.3.45.1.exe, XunXian_V1.4.4.1.exe, XunXian_V1.4.23.1.exe, XunXian_V2.1.4.1.exe ..?  
 
-**ManualPatch files:** (File name format: `ManualPatch<fromGameVersion>-<toGameVersion>[-SD].exe`. These contain the **entirety** of all game asset files being updated.)  
-**Have:** (1720+ in total) From ManualPatch1.0.46.1-1.1.4.1.exe to ManualPatch2.0.24.1-2.0.25.1.exe, from ManualPatch2.0.26.1-2.1.4.1.exe to ManualPatch2.1.24.1-2.1.25.1, and an unbroken line from ManualPatch2.3.23.1-2.3.24.1.exe to the latest game version  
-Special patches (mostly fixing some old game issues, ignore): [ManualPatch-XXXDLYC.exe, ManualPatch-XXXDLYC-TYF.exe](https://xx.qq.com/webplat/info/news_version3/154/2233/3889/3892/m2701/201402/246961.shtml), [ManualPatch-3.4.33.1-0514-SD.exe](https://tieba.baidu.com/p/3043028703?pid=50514377099&cid=0#50514377099), [patcherupdate.exe for =<v2.6.2.1](https://xx.qq.com/webplat/info/news_version3/154/26505/26506/26507/m19584/201212/185326.shtml), [ManualPatch_font_noversion.exe, ManualPatch_font_noversion-lt.exe](https://xx.qq.com/web201505/other.shtml)  
-**Important missing** (All before ManualPatch1.0.46.1-1.1.4.1.exe): ...? 0.8105.10-0.8105.12 0.8105.12-0.8105.13 0.8105.13-0.8105.14 0.8105.14-0.8105.15 0.8105.15-0.8105.16 0.8105.16-0.8105.17 0.8105.17-0.8105.18 0.8105.18-0.8105.19 0.8105.19-0.8105.20 0.8105.20-0.8204.05 0.8204.05-0.8204.06 0.8204.06-0.8204.07 0.8204.07-0.8204.08 0.8204.08-0.8304.05 0.8304.05-0.8304.06 0.8304.06-0.8304.07 0.8304.07-0.8304.08 0.8304.08-0.8305.05 0.8305.05-0.8305.06 0.8305.06-0.8305.07 0.8305.07-0.8305.08 0.8305.08-0.8305.09 0.8305.09-0.8306.02 0.8306.02-0.8306.03 0.8306.03-0.8306.04 0.8306.04-0.8306.05 0.8306.05-1.0.3.1 1.0.3.1-1.0.4.1 1.0.4.1-1.0.5.1 1.0.5.1-1.0.23.1 1.0.23.1-1.0.24.1 1.0.24.1-1.0.25.1 1.0.25.1-1.0.31.1 1.0.31.1-1.0.32.1 1.0.32.1-1.0.43.1 1.0.43.1-1.0.44.1 1.0.32.1-1.0.44.1 1.0.44.1-1.0.45.1 1.0.45.1-1.0.46.1,  
+**ManualPatch files** (File name format: `ManualPatch<fromGameVersion>-<toGameVersion>[-SD].exe`. These contain the **entirety** of all game asset files being updated.):  
+**Have:**  
+(1720+ in total) From ManualPatch1.0.46.1-1.1.4.1.exe to ManualPatch2.0.24.1-2.0.25.1.exe, from ManualPatch2.0.26.1-2.1.4.1.exe to ManualPatch2.1.24.1-2.1.25.1, and an unbroken line from ManualPatch2.3.23.1-2.3.24.1.exe to the latest game version  
+<small>Special patches (mostly fixing some old game issues, ignore): [ManualPatch-XXXDLYC.exe, ManualPatch-XXXDLYC-TYF.exe](https://xx.qq.com/webplat/info/news_version3/154/2233/3889/3892/m2701/201402/246961.shtml), [ManualPatch-3.4.33.1-0514-SD.exe](https://tieba.baidu.com/p/3043028703?pid=50514377099&cid=0#50514377099), [patcherupdate.exe for =<v2.6.2.1](https://xx.qq.com/webplat/info/news_version3/154/26505/26506/26507/m19584/201212/185326.shtml), [ManualPatch_font_noversion.exe, ManualPatch_font_noversion-lt.exe](https://xx.qq.com/web201505/other.shtml)</small>  
+**Important missing:**  
+(All before ManualPatch1.0.46.1-1.1.4.1.exe) ...? 0.8105.10-0.8105.12 0.8105.12-0.8105.13 0.8105.13-0.8105.14 0.8105.14-0.8105.15 0.8105.15-0.8105.16 0.8105.16-0.8105.17 0.8105.17-0.8105.18 0.8105.18-0.8105.19 0.8105.19-0.8105.20 0.8105.20-0.8204.05 0.8204.05-0.8204.06 0.8204.06-0.8204.07 0.8204.07-0.8204.08 0.8204.08-0.8304.05 0.8304.05-0.8304.06 0.8304.06-0.8304.07 0.8304.07-0.8304.08 0.8304.08-0.8305.05 0.8305.05-0.8305.06 0.8305.06-0.8305.07 0.8305.07-0.8305.08 0.8305.08-0.8305.09 0.8305.09-0.8306.02 0.8306.02-0.8306.03 0.8306.03-0.8306.04 0.8306.04-0.8306.05 0.8306.05-1.0.3.1 1.0.3.1-1.0.4.1 1.0.4.1-1.0.5.1 1.0.5.1-1.0.23.1 1.0.23.1-1.0.24.1 1.0.24.1-1.0.25.1 1.0.25.1-1.0.31.1 1.0.31.1-1.0.32.1 1.0.32.1-1.0.43.1 1.0.43.1-1.0.44.1 1.0.32.1-1.0.44.1 1.0.44.1-1.0.45.1 1.0.45.1-1.0.46.1,  
 ManualPatch2.0.25.1-2.0.26.1.exe,  
 2.1.25.1-2.1.26.1 2.1.26.1-2.1.27.1 2.1.27.1-2.1.28.1 2.1.28.1-2.1.41.1 2.1.41.1-2.1.42.1 2.1.42.1-2.1.43.1 2.1.43.1-2.1.60.1 2.1.60.1-2.2.3.1 2.2.3.1-2.2.4.1 2.2.4.1-2.2.5.1 2.2.5.1-2.2.21.1 2.2.21.1-2.2.22.1 2.2.22.1-2.2.23.1 2.2.23.1-2.2.25.1 2.2.25.1-2.2.27.1 2.2.27.1-2.2.29.1 2.2.29.1-2.2.42.1 2.2.42.1-2.2.43.1 2.2.43.1-2.2.61.1 2.2.61.1-2.2.63.1 2.2.63.1-2.3.3.1 2.3.3.1-2.3.4.1 2.3.4.1-2.3.5.1 2.3.5.1-2.3.7.1 2.3.7.1-2.3.22.1 2.3.22.1-2.3.23.1,  
 Test realm updates: ...? 0.8204.07-0.8304.01 1.0.31.1-1.0.41.1 1.0.41.1-1.0.43.1 1.1.0.1-1.1.1.1 1.1.1.1-1.1.2.1 1.1.6.1-1.1.20.1 1.1.27.1-1.2.0.1 1.2.25.2-1.3.0.1 1.2.25.2-1.3.1.1 1.3.5.1-1.3.20.1 1.3.68.1-1.4.0.1 1.4.46.1-2.0.0.1 2.0.6.1-2.0.8.1 2.1.7.1-2.1.20.1 2.1.24.1-2.1.27.1 2.1.43.1-2.2.0.1 2.2.2.1-2.2.20.1 2.3.2.1-2.3.4.1 2.3.5.1-2.3.6.1 2.3.20.1-2.3.21.1 2.3.24.1-2.4.0.1 ...?  
 
 **Server files:**  
-**Have:** "寻仙手工端+寻仙之路+寻仙马端源码" - The widespread **incomplete** official Malaysian server-side compiled binaries with a lot of symbols leak. It's for the game version 3.5.66.1. Basically all of the most important server-side binaries should be there, although some are missing, making this leak not something that can be instantly launched to get a local version of the game running. I have multiple versions of the repack releases of these files, but they all seem to be mostly the same.  
+**Have:** "寻仙手工端+寻仙之路+寻仙马端源码" - The widespread, **incomplete**, official Malaysian server-side leak of compiled binaries with symbols. For the game version 3.5.66.1. Basically all of the most important server-side binaries should be there, although some are missing, making this leak not something that can be instantly launched to get a local version of the game running. I have multiple versions of the repack releases of these files, but they all seem to be mostly the same.  
 **Important missing:** The actual full Malaysian server leak, and any other server files.  
 
 **Private server clients:**  
@@ -112,7 +122,7 @@ Test realm updates: ...? 0.8204.07-0.8304.01 1.0.31.1-1.0.41.1 1.0.41.1-1.0.43.1
 
 ---
 
-### Archiving Xunxian published in Malaysia by Cubinet Interactive (Cubizone) (2010-2014?):
+### Archiving Xunxian published in Malaysia by Cubinet Interactive (Cubizone) (2009-2014?):
 
 **Full clients** ([Archived download page](https://web.archive.org/web/20091212154100/http://x2online.cubizone.com/chi/index.php?option=com_content&view=article&id=111&Itemid=132)):  
 **Have:** 2.3.25.13("10.8复古 (Retro)" private server  version), 3.5.66.1(version associated with the partial server-side leaked files)  
@@ -236,14 +246,14 @@ So for anyone that wants to help as just a genuine fan of the game, they can:
 
     - There are some ManualPatch files that were uploaded to VirusTotal.com that can be downloaded, but an expensive premium/enterprise account is needed to do so, and also to use the Advanced Search site feature to potentially find more files. We would basically need to find someone who has a job as a security malware reverse-engineer with such a premium account in order to get these files.  
 
-    - The biggest help (aside from the game source code itself leaking or there being an entirely new server-side file leak) would be to just find the **complete** Malaysian server-side files leak.  
-    Although from what I understand that is being monopolized by private server owners in China and won't be shared.  
+    - Aside from the game source code itself leaking or there being an entirely new server-side file leak, it would also be nice to find the **complete** Malaysian server-side files leak.  
+    Although from what I understand that is being monopolized by some private server owner in China and won't be shared.  
     The server-side files that are shared/sold online seem to all be incomplete, or at best look like they are complete inside a compressed .zip archive when looking at it with WinRAR/7-zip, but the data inside the archive is actually still incomplete, since when looking at the **raw data** of the .zip archive through a hex editor you see that some of the data inside was zeroed out manually only **after** actually being compressed, leading to the archive viewers to still display correct metadata as if all the files were there, but no longer have the actual data of some files at all.  
 
 - If you have done any reverse-engineering or decompiling of any of these games, you can help by sending your work. Potentially also unpacking/dumping all of the packed game .exe and .dll files of the later game versions, which are packed with Tencent Protect (TenProtect/Anti-Cheat Expert).  
 
 ---
 
-<small>*Information mentioned in this project might not be fully correct.*</small>  
+<small>*Information mentioned in this project is not exhaustive and might not be fully correct.*</small>  
 <small>*This is an unofficial, non-commercial, fan educational research project not affiliated with any of the official companies or official developers.*</small>  
 <small>*All game assets and intellectual property belong to their respective owners.*</small>  
